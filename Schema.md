@@ -9,19 +9,23 @@
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
-* index on username, unique:true
-* index on email, unique:true
-* index on session_token, unique:true
+* indexed on username, unique:true
+* indexed on email, unique:true
+* indexed on session_token, unique:true
 
 ## `products`
-| **column name** | **data type** | **details**           |
-|-----------------|---------------|-----------------------|
-| `id`            | integer       | not null, primary key |
-| `product_name`  | string        | not null              |
-| `description`   | string        | not null              |
-| `price`         | float         | not null              |
-| `created_at`    | datetime      | not null              |
-| `updated_at`    | datetime      | not null              |
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | integer       | not null, primary key          |
+| `category_id`   | integer       | not null, indexed, foreign key |
+| `product_name`  | string        | not null                       |
+| `description`   | string        | not null                       |
+| `price`         | float         | not null                       |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
+
+* category_id associates with category
+* indexed on category_id
 
 ## `shopping_carts`
 | **column name** | **data type** | **details**                    |
@@ -68,3 +72,10 @@
 * indexed on user_id
 * product_id associates review with product
 * indexed on product_id
+
+## `category`
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | integer       | not null, primary key          |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
