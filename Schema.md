@@ -22,7 +22,7 @@
 | `description`   | string        | not null                       |
 | `type`          | string        | not null                       |
 | `price`         | float         | not null                       |
-| `size`          | string        | not null                       |
+| `size`          | integer       | not null                       |
 | `color`         | string        | not null                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
