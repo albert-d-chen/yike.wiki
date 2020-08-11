@@ -20,6 +20,7 @@
 | `category_id`   | integer       | not null, indexed, foreign key |
 | `product_name`  | string        | not null                       |
 | `description`   | string        | not null                       |
+| `type`          | string        | not null                       |
 | `price`         | float         | not null                       |
 | `size`          | string        | not null                       |
 | `color`         | string        | not null                       |
