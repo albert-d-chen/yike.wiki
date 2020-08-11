@@ -21,26 +21,25 @@
 | `product_name`  | string        | not null                       |
 | `description`   | string        | not null                       |
 | `price`         | float         | not null                       |
+| `size`          | string        | not null                       |
+| `color`         | string        | not null                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
 * category_id associates with category
 * indexed on category_id
 
-## `shopping_carts`
+## `shopping_cart`
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
 | `user_id`       | integer       | not null, indexed, foreign key |
-| `product_id`    | integer       | not null, indexed, foreign key |
 | `checked_out`   | boolean       | not null                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
 * user_id associates cart with user
 * indexed on user_id
-* product_id associates products with cart
-* indexed on product_id
 
 ## `cart_items`
 | **column name** | **data type** | **details**                    |
