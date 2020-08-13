@@ -16,7 +16,7 @@
         products: {
             1: {
                 id: 1,
-                product_name: 'Mamba Focus',
+                productName: 'Mamba Focus',
                 description: 'Focus of a mamba.',
                 type: 'Shoes',
                 price: 199.99,
@@ -25,7 +25,7 @@
             },
             2: {
                 id: 2,
-                product_name: 'Kobe 5 Protro',
+                productName: 'Kobe 5 Protro',
                 description: 'Become a pro baller.',
                 type: 'Shoes',
                 price: 99.99,
@@ -33,7 +33,7 @@
                 color: 'white'
             },
         },
-        shoppingCart: {
+        shoppingCarts: {
             1: {
                 id: 1,
                 userId: 1,
