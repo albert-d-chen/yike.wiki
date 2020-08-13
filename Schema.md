@@ -17,9 +17,9 @@
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
-| `category_id`   | integer       | not null, indexed, foreign key |
+| `category_id`   | integer       | not null, indexed, foreign_key |
 | `product_name`  | string        | not null                       |
-| `description`   | string        | not null                       |
+| `description`   | text          | not null                       |
 | `type`          | string        | not null                       |
 | `price`         | float         | not null                       |
 | `size`          | integer       | not null                       |
@@ -34,7 +34,7 @@
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
-| `user_id`       | integer       | not null, indexed, foreign key |
+| `user_id`       | integer       | not null, indexed, foreign_key |
 | `checked_out`   | boolean       | not null                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
@@ -46,8 +46,8 @@
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
-| `product_id`    | integer       | not null, indexed, foreign key |
-| `cart_id`       | integer       | not null, indexed, foreign key |
+| `product_id`    | integer       | not null, indexed, foreign_key |
+| `cart_id`       | integer       | not null, indexed, foreign_key |
 | `quantity`      | integer       | not null                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
@@ -61,8 +61,8 @@
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
-| `user_id`       | integer       | not null, indexed, foreign key |
-| `product_id`    | integer       | not null, indexed, foreign key |
+| `user_id`       | integer       | not null, indexed, foreign_key |
+| `product_id`    | integer       | not null, indexed, foreign_key |
 | `rating`        | integer       | not null                       |
 | `body`          | text          |                                |
 | `created_at`    | datetime      | not null                       |
@@ -73,6 +73,7 @@
 * product_id associates review with product
 * indexed on product_id
 
+//???
 ## `category`
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
@@ -80,3 +81,4 @@
 | `category_name` | string        | not null                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
+//
