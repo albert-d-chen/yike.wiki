@@ -38,7 +38,11 @@
     * `ReviewForm`
 * `/reviews/:reviewId/edit`
     * `ReviewForm`
-* `/cart/cartId`
+* `/cart/:cartId`
     * `CartShow`
+* `/cartItems/:cartItemId`
+    * `CartItemShow`
+* `/cartItems/:cartItemId/edit`
+    * `CartItemForm`
     
 
