@@ -1,3 +1,5 @@
+Yike, a Nike clone, is an online shop application of Kobe themed attire that allows users to purchase and rate products.
+
 ## 1. User Authentication (2 days)
 * Should be able to sign up, log in, and log out
 * Can demo login
