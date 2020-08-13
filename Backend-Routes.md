@@ -4,12 +4,19 @@
 ## API Endpoints 
 
 ### **`users`**
-* `GET /api/users` - Return user
+* `GET /api/users/:id` - Return specific user
 * `POST /api/users` - Create a new user
 
 ### **`session`**
 * `POST /api/session` - Login user
 * `DELETE /api/session` - Logout user
+
+### **`products`**
+* `GET /api/products` - Return all products
+* `GET /api/products/:id` - Return specific product information
+* `POST /api/products` - Create a new product
+* `PATCH/PUT /api/products/:id - Edit a product
+* `DELETE /api/products/:id - Remove a product
 
 ### **`reviews`**
 * `GET /api/reviews` - Return all reviews
