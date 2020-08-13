@@ -5,7 +5,7 @@ Welcome to the Yike wiki!
 
 * [MVP List](https://github.com/albert-d-chen/Yike/wiki/MVP-List)
 
-* [Schema](https://github.com/albert-d-chen/Yike/wiki/Schema)
+* [Database Schema](https://github.com/albert-d-chen/Yike/wiki/Schema)
 
 * [Sample State](https://github.com/albert-d-chen/Yike/wiki/Sample-State)
 
