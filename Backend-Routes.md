@@ -29,6 +29,6 @@
 
 ### **`carts`**
 * `GET /api/users/cart` - Return user's shopping cart
-* `POST /api/users/cart/product_id` -  Add item to user's shopping cart 
+* `POST /api/users/cart` -  Add item to user's shopping cart 
 * `PATCH/PUT /api/users/cart/product_id` - Edit an item in the user's shopping cart
 * `DELETE /api/users/cart/product_id` - Remove item from user's shopping cart
