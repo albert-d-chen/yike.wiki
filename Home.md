@@ -1,11 +1,14 @@
 Welcome to the Yike wiki!
 
-[MVP List](https://github.com/albert-d-chen/Yike/wiki/MVP-List)
+## YIKE Design Documents
+***A Nike clone, a shop for Kobe inspired attire***
 
-[Schema](https://github.com/albert-d-chen/Yike/wiki/Schema)
+* [MVP List](https://github.com/albert-d-chen/Yike/wiki/MVP-List)
 
-[Sample State](https://github.com/albert-d-chen/Yike/wiki/Sample-State)
+* [Schema](https://github.com/albert-d-chen/Yike/wiki/Schema)
 
-[Backend Routes](https://github.com/albert-d-chen/Yike/wiki/Backend-Routes)
+* [Sample State](https://github.com/albert-d-chen/Yike/wiki/Sample-State)
 
-[Frontend Routes](https://github.com/albert-d-chen/Yike/wiki/Frontend-Routes)
+* [Backend Routes](https://github.com/albert-d-chen/Yike/wiki/Backend-Routes)
+
+* [Frontend Routes](https://github.com/albert-d-chen/Yike/wiki/Frontend-Routes)
