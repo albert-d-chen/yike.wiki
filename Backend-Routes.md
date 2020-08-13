@@ -27,7 +27,7 @@
 * `PATCH/PUT /api/reviews/:id` - Edit a review
 * `DELETE /api/session` - Delete a review
 
-### **`cart`**
+### **`carts`**
 * `GET /api/users/cart` - Return user's shopping cart
 * `POST /api/users/cart/product_id` -  Add item to user's shopping cart 
 * `PATCH/PUT /api/users/cart/product_id` - Edit an item in the user's shopping cart
