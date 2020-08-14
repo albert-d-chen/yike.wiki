@@ -9,9 +9,9 @@
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
 
-* indexed on username, unique:true
-* indexed on email, unique:true
-* indexed on session_token, unique:true
+* indexed on `username, unique:true`
+* indexed on `email, unique:true`
+* indexed on `session_token, unique:true`
 
 ## `products`
 | **column name** | **data type** | **details**                    |
@@ -27,8 +27,8 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-* category_id associates with category
-* indexed on category_id
+* `category_id` associates with `category`
+* indexed on `category_id`
 
 ## `shopping_cart`
 | **column name** | **data type** | **details**                    |
@@ -39,8 +39,8 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-* user_id associates cart with user
-* indexed on user_id
+* `user_id` associates `shopping_cart` with `user`
+* indexed on `user_id`
 
 ## `cart_items`
 | **column name** | **data type** | **details**                    |
@@ -52,10 +52,10 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-* product_id associates cart with product listing
-* indexed on product_id
-* cart_id associates product listing with shopping cart
-* indexed on cart_id
+* `product_id` associates `shopping_carts` with `products` listing
+* indexed on `product_id`
+* `cart_id` associates `products` listing with `shopping_carts`
+* indexed on `cart_id`
 
 ## `reviews`
 | **column name** | **data type** | **details**                    |
@@ -68,17 +68,7 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-* user_id associates review with user 
-* indexed on user_id
-* product_id associates review with product
-* indexed on product_id
-
-//???
-## `category`
-| **column name** | **data type** | **details**                    |
-|-----------------|---------------|--------------------------------|
-| `id`            | integer       | not null, primary key          |
-| `category_name` | string        | not null                       |
-| `created_at`    | datetime      | not null                       |
-| `updated_at`    | datetime      | not null                       |
-//
+* `user_id` associates `reviews` with `users`
+* indexed on `user_id`
+* `product_id` associates `reviews` with `products` listing
+* indexed on `product_id`
