@@ -19,7 +19,7 @@
 * `/signup`
   * `SessionForm`
 * `/users/:userId`
-  * `ProfileComponent`
+  * `Profile`
 * `/products`
   * `ProductsIndex`
 * `/products/:productId`
