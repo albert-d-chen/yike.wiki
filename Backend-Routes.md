@@ -15,11 +15,6 @@
 * `GET /api/products` - Return all products
 * `GET /api/products/:id` - Return specific product information
 
-//not sure if below needed
-* `POST /api/products` - Create a new product
-* `PATCH/PUT /api/products/:id - Edit a product
-* `DELETE /api/products/:id - Remove a product
-
 ### **`reviews`**
 * `GET /api/reviews` - Return all reviews
 * `GET /api/reviews/:id` - Return specific review
@@ -30,5 +25,5 @@
 ### **`carts`**
 * `GET /api/users/cart` - Return user's shopping cart
 * `POST /api/users/cart` -  Add item to user's shopping cart 
-* `PATCH/PUT /api/users/cart/product_id` - Edit an item in the user's shopping cart
-* `DELETE /api/users/cart/product_id` - Remove item from user's shopping cart
+* `PATCH/PUT /api/users/cart/:product_id` - Edit an item in the user's shopping cart
+* `DELETE /api/users/cart/:product_id` - Remove item from user's shopping cart
