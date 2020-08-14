@@ -6,11 +6,13 @@
                 id: 1,
                 username: "shanelle",
                 email: 'shanellyfurtado@gmail.com',
+                reviewIds: [1]
             },
             2: {
                 id: 2,
                 username: "ayce",
                 email: 'allyoucaneat@gmail.com',
+                reviewIds: [2]
             }
         },
         products: {
